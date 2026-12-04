@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr17-meta-ast-rsi-2026-12-02",
+  "seal": "OMEGA-000001627",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T04:04:30Z",
+  "sealed_merkle_root": "45a2521d7a4e6b5dead1805ecf14fc71b07f85047ea836b9d34e9b94b01758b3",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]

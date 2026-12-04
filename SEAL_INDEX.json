@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr17-meta-ast-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001627",
+   "seal_number": 1627,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "45a2521d7a4e6b5dead1805ecf14fc71b07f85047ea836b9d34e9b94b01758b3",
+   "verifier": "verify_ksr17_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_953ac2f976354fdf80906def",
+   "sealed_at": "2026-12-02T04:04:30Z",
+   "bundle": "https://clawx.click/evidence/ksr17-meta-ast-rsi-2026-12-02/"
+  }
+ }
+}
